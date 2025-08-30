@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Flex + Grid Layout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- 1. Один блок ліворуч, один праворуч -->
+    <div class="row between">
+        <div class="box">Ліво</div>
+        <div class="box">Право</div>
+    </div>
+
+    <!-- 2. Один блок ліворуч, кілька праворуч -->
+    <div class="row between">
+        <div class="box">Ліво</div>
+        <div class="grid-row">
+            <div class="box">Право1</div>
+            <div class="box">Право2</div>
+            <div class="box">Право3</div>
+        </div>
+    </div>
+
+    <!-- 3. Два блоки ліворуч, два праворуч -->
+    <div class="row between">
+        <div class="grid-row">
+            <div class="box">Ліво1</div>
+            <div class="box">Ліво2</div>
+        </div>
+        <div class="grid-row">
+            <div class="box">Право1</div>
+            <div class="box">Право2</div>
+        </div>
+    </div>
+
+    <!-- 4. Три праворуч -->
+    <div class="row end">
+        <div class="grid-row">
+            <div class="box big">Право вел.</div>
+            <div class="grid-col">
+                <div class="box small">Право мал.1</div>
+                <div class="box small">Право мал.2</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Три по центру -->
+    <div class="row center">
+        <div class="grid-row">
+            <div class="box big">Центр вел.</div>
+            <div class="grid-col">
+                <div class="box small">Центр мал.1</div>
+                <div class="box small">Центр мал.2</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+/* Базові стилі */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+/* Контейнер-рядок (flexbox) */
+.row {
+    display: flex;
+    margin-bottom: 30px;
+    background: #e9e9e9;
+    padding: 10px;
+    align-items: flex-start;
+}
+
+/* Модифікатори вирівнювання */
+.row.between {
+    justify-content: space-between;
+}
+
+.row.center {
+    justify-content: center;
+}
+
+.row.end {
+    justify-content: flex-end;
+}
+
+/* Блок */
+.box {
+    background: #aaa;
+    padding: 20px;
+    margin: 5px;
+    min-width: 100px;
+    text-align: center;
+}
+
+.big {
+    min-width: 200px;
+    min-height: 100px;
+}
+
+.small {
+    min-width: 120px;
+    min-height: 40px;
+}
+
+/* Грід в ряд */
+.grid-row {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+/* Грід у колонку */
+.grid-col {
+    display: grid;
+    grid-auto-flow: row;
+    gap: 10px;
+}
